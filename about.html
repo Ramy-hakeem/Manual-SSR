@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - My Simple Homepage</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        color: #333;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+        color: #222;
+      }
+
+      nav {
+        margin-top: 0.5rem;
+      }
+
+      nav a {
+        margin-right: 1rem;
+        text-decoration: none;
+        color: #444;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #0077cc;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: left;
+        padding: 2rem;
+      }
+
+      main .content {
+        max-width: 700px;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      main h2 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        color: #444;
+      }
+
+      main p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+
+      footer {
+        background: rgba(255, 255, 255, 0.9);
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.9rem;
+        box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>My Homepage</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="content">
+        <h2>About Me</h2>
+        <p>
+          Hi! I’m building a simple website using just HTML and CSS. This page
+          is here to tell you a little bit more about me.
+        </p>
+        <p>
+          I enjoy learning web development, experimenting with new technologies,
+          and building small projects like this one. My goal is to keep things
+          simple, clean, and easy to use.
+        </p>
+        <p>
+          Feel free to explore the rest of this site to see how it all comes
+          together!
+        </p>
+      </div>
+    </main>
+
+    <footer>&copy; 2025 My Simple Homepage. All rights reserved.</footer>
+  </body>
+</html>
